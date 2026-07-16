@@ -72,7 +72,7 @@
 ###
 
 <div align="center">
-  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=Ripeeerr&theme=dark&background=0D1117&border=2A3036" alt="GitHub Streak" /></a>
+  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=Ripeeerr&theme=dark&card_width=700&background=45%2C0D1117%2C0D1117" alt="GitHub Streak" /></a>
 </div>
 
 ###
@@ -84,8 +84,8 @@
 ###
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ripeeerr&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ripeeerr&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ripeeerr&theme=github_dark" width="345" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ripeeerr&theme=github_dark" width="345" />
 </div>
 
 ###
